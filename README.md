@@ -3,9 +3,6 @@
 **Lost, broken, unresponsive, or battery-draining Logitech Z407 wireless Bluetooth control dial?**  
 Control your **Logitech Z407 Bluetooth computer speakers with subwoofer** directly from your Windows PC over Bluetooth Low Energy (BLE) — no physical dial required.
 
-> **¿Tu dial Bluetooth de Logitech Z407 no funciona, se perdió o se desconecta?**  
-> Esta aplicación para Windows reemplaza el control inalámbrico original (Wireless Control Dial) directamente desde tu PC usando Bluetooth LE: volumen, **subir/bajar bass**, play/pausa y cambio de entrada (Bluetooth, Aux, USB).
-
 ---
 
 ## Why Use This App? (Logitech Z407 Dial Problems Solved)
