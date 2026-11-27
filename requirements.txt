@@ -1,0 +1,3 @@
+customtkinter
+bleak
+cx_Freeze
